@@ -1,0 +1,13 @@
+id,name,region,city,capacity_units,holding_cost_multiplier
+LOC_MUM,Mumbai Central Hub,West,Mumbai,25000,1.2
+LOC_DEL,Delhi NCR Fulfillment,North,Delhi,30000,1.1
+LOC_BLR,Bengaluru Tech Store,South,Bengaluru,22000,1.15
+LOC_MAA,Chennai Port Node,South,Chennai,18000,1.0
+LOC_HYD,Hyderabad Metro Depot,South,Hyderabad,20000,1.05
+LOC_CCU,Kolkata East Hub,East,Kolkata,16000,0.95
+LOC_PNQ,Pune Express Store,West,Pune,15000,1.1
+LOC_AMD,Ahmedabad Retail Center,West,Ahmedabad,16000,0.9
+LOC_JAI,Jaipur Pink City Hub,North,Jaipur,14000,0.85
+LOC_LKO,Lucknow North Depot,North,Lucknow,13000,0.85
+LOC_IXC,Chandigarh Tri-City Hub,North,Chandigarh,12000,0.9
+LOC_COK,Kochi Coastal Center,South,Kochi,12000,0.95

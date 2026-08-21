@@ -1,0 +1,89 @@
+sku_id,name,category,unit_price_inr,unit_cost_inr,margin_rate,weight_kg,lead_time_days,shelf_life_days
+SKU_101,Mother Dairy Toned Milk 1L,Dairy,60.0,54.0,0.1,1.0,1,7
+SKU_102,Amul Taaza Toned Milk 1L,Dairy,64.0,55.0,0.1406,1.0,1,7
+SKU_103,Mother Dairy Cow Milk 1L,Dairy,58.0,48.0,0.1724,1.0,1,7
+SKU_104,Amul Full Cream Milk 1L,Dairy,68.0,58.0,0.1471,1.0,1,7
+SKU_105,Nestle a+ Toned Milk 1L,Dairy,72.0,61.0,0.1528,1.0,1,7
+SKU_106,Amul Gold Full Cream Milk 500ml,Dairy,36.0,30.0,0.1667,1.0,1,7
+SKU_107,Amul Butter 500g,Dairy,275.0,225.0,0.1818,1.0,1,7
+SKU_108,Mother Dairy Butter 100g,Dairy,59.0,48.0,0.1864,1.0,1,7
+SKU_109,Amul Pure Ghee 1L,Dairy,680.0,560.0,0.1765,1.0,1,7
+SKU_110,Patanjali Cow Ghee 1L,Dairy,620.0,510.0,0.1774,1.0,1,7
+SKU_111,Gowardhan Ghee 500ml,Dairy,340.0,280.0,0.1765,1.0,1,7
+SKU_112,Mother Dairy Paneer 200g,Dairy,100.0,78.0,0.22,1.0,1,7
+SKU_113,Amul Paneer 200g,Dairy,96.0,74.0,0.2292,1.0,1,7
+SKU_114,Britannia Cheese Slices 200g,Dairy,155.0,118.0,0.2387,1.0,1,7
+SKU_115,Banana 1kg,Fruits & Vegetables,40.0,28.0,0.3,0.8,1,5
+SKU_116,Apple (Shimla) 1kg,Fruits & Vegetables,160.0,110.0,0.3125,0.8,1,5
+SKU_117,Mango Alphonso 1kg,Fruits & Vegetables,350.0,260.0,0.2571,0.8,1,5
+SKU_118,Pomegranate 1kg,Fruits & Vegetables,180.0,130.0,0.2778,0.8,1,5
+SKU_119,Orange 1kg,Fruits & Vegetables,80.0,55.0,0.3125,0.8,1,5
+SKU_120,Grapes 1kg,Fruits & Vegetables,120.0,88.0,0.2667,0.8,1,5
+SKU_121,Tomato 1kg,Fruits & Vegetables,40.0,25.0,0.375,0.8,1,5
+SKU_122,Potato 1kg,Fruits & Vegetables,25.0,16.0,0.36,0.8,1,5
+SKU_123,Onion 1kg,Fruits & Vegetables,30.0,20.0,0.3333,0.8,1,5
+SKU_124,Capsicum 1kg,Fruits & Vegetables,80.0,55.0,0.3125,0.8,1,5
+SKU_125,Spinach 250g,Fruits & Vegetables,20.0,13.0,0.35,0.8,1,5
+SKU_126,Carrot 1kg,Fruits & Vegetables,40.0,28.0,0.3,0.8,1,5
+SKU_127,Maggi 2-Minute Noodles 70g,Fast Food,14.0,9.0,0.3571,0.3,2,180
+SKU_128,Yippee Magic Masala Noodles 70g,Fast Food,12.0,8.0,0.3333,0.3,2,180
+SKU_129,Knorr Classic Chicken Noodles 70g,Fast Food,14.0,9.0,0.3571,0.3,2,180
+SKU_130,Top Ramen Curry 70g,Fast Food,12.0,8.0,0.3333,0.3,2,180
+SKU_131,Parle-G Original Gluco Biscuits 800g,Fast Food,65.0,47.0,0.2769,0.3,2,180
+SKU_132,Britannia Good Day Cashew Cookies 200g,Fast Food,50.0,36.0,0.28,0.3,2,180
+SKU_133,Haldiram's Aloo Bhujia 400g,Fast Food,190.0,145.0,0.2368,0.3,2,180
+SKU_134,Lay's India Magic Masala 48g,Fast Food,20.0,13.0,0.35,0.3,2,180
+SKU_135,Pringles Original 107g,Fast Food,145.0,108.0,0.2552,0.3,2,180
+SKU_136,Coca-Cola 750ml,Fast Food,50.0,35.0,0.3,0.3,2,180
+SKU_137,Pepsi 750ml,Fast Food,48.0,34.0,0.2917,0.3,2,180
+SKU_138,Real Fruit Power Apple Juice 1L,Fast Food,100.0,72.0,0.28,0.3,2,180
+SKU_139,Tropicana Orange Juice 1L,Fast Food,125.0,90.0,0.28,0.3,2,180
+SKU_140,Bisleri Water 1L,Fast Food,20.0,12.0,0.4,0.3,2,180
+SKU_141,Lizol Disinfectant Surface Cleaner 1L,Household,195.0,145.0,0.2564,1.5,3,730
+SKU_142,Harpic Power Plus 1L,Household,210.0,158.0,0.2476,1.5,3,730
+SKU_143,Dettol Disinfectant 500ml,Household,195.0,148.0,0.241,1.5,3,730
+SKU_144,Colin Glass Cleaner 500ml,Household,120.0,90.0,0.25,1.5,3,730
+SKU_145,Domex Toilet Cleaner 1L,Household,120.0,88.0,0.2667,1.5,3,730
+SKU_146,Ariel Matic Powder 2kg,Household,390.0,298.0,0.2359,1.5,3,730
+SKU_147,Surf Excel Easy Wash 3kg,Household,480.0,366.0,0.2375,1.5,3,730
+SKU_148,Tide Plus Extra Power 3kg,Household,440.0,336.0,0.2364,1.5,3,730
+SKU_149,Rin Advanced Powder 3kg,Household,265.0,202.0,0.2377,1.5,3,730
+SKU_150,Vim Dish Wash Bar 200g,Household,37.0,27.0,0.2703,1.5,3,730
+SKU_151,Good Knight Fast Card (10 cards),Household,55.0,40.0,0.2727,1.5,3,730
+SKU_152,Mortein Mosquito Coil,Household,75.0,55.0,0.2667,1.5,3,730
+SKU_153,Eveready Super Heavy Duty AAA Battery,Household,80.0,58.0,0.275,1.5,3,730
+SKU_154,Duracell AA Battery 4-pack,Household,240.0,182.0,0.2417,1.5,3,730
+SKU_155,Philips HL7756 750W Mixer Grinder,Electric Appliances,2800.0,2240.0,0.2,2.0,5,730
+SKU_156,Bajaj Rex 500W Mixer Grinder,Electric Appliances,1400.0,1120.0,0.2,2.0,5,730
+SKU_157,Havells Cenza 2000W Kettle,Electric Appliances,1450.0,1160.0,0.2,2.0,5,730
+SKU_158,Prestige Atlas Plus 750W Mixer,Electric Appliances,2200.0,1760.0,0.2,2.0,5,730
+SKU_159,boAt BassHeads 100 Earphones,Electric Appliances,399.0,319.0,0.2005,2.0,5,730
+SKU_160,JBL C100SI Wired Headphones,Electric Appliances,699.0,559.0,0.2003,2.0,5,730
+SKU_161,Realme Buds 2 Wired Earphones,Electric Appliances,299.0,239.0,0.2007,2.0,5,730
+SKU_162,Mi In-Ear Headphones Basic,Electric Appliances,399.0,319.0,0.2005,2.0,5,730
+SKU_163,Prestige Pressure Cooker 3L,Electric Appliances,1450.0,870.0,0.4,2.0,5,730
+SKU_164,Hawkins Stainless Steel Cooker 3L,Electric Appliances,1695.0,1017.0,0.4,2.0,5,730
+SKU_165,Milton Thermosteel Flipper 1000ml,Electric Appliances,695.0,417.0,0.4,2.0,5,730
+SKU_166,Nilkamal Plastic Stool,Furniture,395.0,296.0,0.2506,8.0,7,730
+SKU_167,Cello Novelty Big Plastic Cabinet,Furniture,1995.0,1596.0,0.2,8.0,7,730
+SKU_168,Godrej Interio Metal Almirah,Furniture,12500.0,9375.0,0.25,8.0,7,730
+SKU_169,Wakefit Orthopaedic Memory Foam Pillow,Furniture,999.0,749.0,0.2503,8.0,7,730
+SKU_170,Green Soul Monster Pro Ergonomic Chair,Furniture,9999.0,7499.0,0.25,8.0,7,730
+SKU_171,AmazonBasics Study Table,Furniture,4999.0,3749.0,0.2501,8.0,7,730
+SKU_172,Durian Jupiter Steel Bookshelf,Furniture,3499.0,2624.0,0.2501,8.0,7,730
+SKU_173,Peter England Formal Shirt,Clothing,1199.0,719.0,0.4003,0.5,4,365
+SKU_174,Van Heusen Slim Fit Jeans,Clothing,2499.0,1499.0,0.4002,0.5,4,365
+SKU_175,Allen Solly Polo T-Shirt,Clothing,999.0,599.0,0.4004,0.5,4,365
+SKU_176,Jockey Cotton Briefs Pack-3,Clothing,399.0,239.0,0.401,0.5,4,365
+SKU_177,Levi's 511 Slim Fit Jeans,Clothing,2999.0,1799.0,0.4001,0.5,4,365
+SKU_178,Biba Straight Kurta,Clothing,1199.0,719.0,0.4003,0.5,4,365
+SKU_179,W Pallazo Pant,Clothing,999.0,599.0,0.4004,0.5,4,365
+SKU_180,FabIndia Cotton Saree,Clothing,2499.0,1499.0,0.4002,0.5,4,365
+SKU_181,Libas Ethnic Kurti,Clothing,799.0,479.0,0.4005,0.5,4,365
+SKU_182,Reynolds 045 Ball Pen 10-pack,Stationery,95.0,62.0,0.3474,0.3,3,365
+SKU_183,Flair Carbonix Pen 5-pack,Stationery,65.0,42.0,0.3538,0.3,3,365
+SKU_184,Apsara Platinum Extra Dark Pencil 10-pack,Stationery,45.0,29.0,0.3556,0.3,3,365
+SKU_185,Staedtler Noris Pencil 12-pack,Stationery,145.0,94.0,0.3517,0.3,3,365
+SKU_186,Classmate Notebook 200 Pages,Stationery,80.0,52.0,0.35,0.3,3,365
+SKU_187,Navneet Youva Notebook 180 Pages,Stationery,60.0,39.0,0.35,0.3,3,365
+SKU_188,Bilt Executive A4 500 Sheets,Stationery,210.0,137.0,0.3476,0.3,3,365

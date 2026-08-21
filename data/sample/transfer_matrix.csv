@@ -1,0 +1,133 @@
+source_location_id,source_name,dest_location_id,dest_name,distance_km,transit_lead_time_hours,base_transfer_cost_per_unit_inr,min_transfer_qty
+LOC_MUM,Mumbai Central Hub,LOC_DEL,Delhi NCR Fulfillment,1415,29,270.0,80
+LOC_MUM,Mumbai Central Hub,LOC_BLR,Bengaluru Tech Store,984,21,177.0,60
+LOC_MUM,Mumbai Central Hub,LOC_MAA,Chennai Port Node,1338,28,241.0,80
+LOC_MUM,Mumbai Central Hub,LOC_HYD,Hyderabad Metro Depot,711,16,160.0,60
+LOC_MUM,Mumbai Central Hub,LOC_CCU,Kolkata East Hub,2081,41,375.0,80
+LOC_MUM,Mumbai Central Hub,LOC_PNQ,Pune Express Store,150,6,60.0,25
+LOC_MUM,Mumbai Central Hub,LOC_AMD,Ahmedabad Retail Center,524,13,120.0,40
+LOC_MUM,Mumbai Central Hub,LOC_JAI,Jaipur Pink City Hub,1153,24,210.0,60
+LOC_MUM,Mumbai Central Hub,LOC_LKO,Lucknow North Depot,1305,27,235.0,80
+LOC_MUM,Mumbai Central Hub,LOC_IXC,Chandigarh Tri-City Hub,1596,33,287.0,80
+LOC_MUM,Mumbai Central Hub,LOC_COK,Kochi Coastal Center,1661,34,299.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_MUM,Mumbai Central Hub,1415,29,270.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_BLR,Bengaluru Tech Store,2150,43,387.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_MAA,Chennai Port Node,2176,43,392.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_HYD,Hyderabad Metro Depot,1575,32,284.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_CCU,Kolkata East Hub,1491,31,270.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_PNQ,Pune Express Store,1483,30,270.0,80
+LOC_DEL,Delhi NCR Fulfillment,LOC_AMD,Ahmedabad Retail Center,950,21,171.0,60
+LOC_DEL,Delhi NCR Fulfillment,LOC_JAI,Jaipur Pink City Hub,280,9,80.0,25
+LOC_DEL,Delhi NCR Fulfillment,LOC_LKO,Lucknow North Depot,555,14,120.0,40
+LOC_DEL,Delhi NCR Fulfillment,LOC_IXC,Chandigarh Tri-City Hub,252,8,80.0,25
+LOC_DEL,Delhi NCR Fulfillment,LOC_COK,Kochi Coastal Center,2822,55,508.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_MUM,Mumbai Central Hub,984,21,177.0,60
+LOC_BLR,Bengaluru Tech Store,LOC_DEL,Delhi NCR Fulfillment,2150,43,387.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_MAA,Chennai Port Node,346,10,80.0,40
+LOC_BLR,Bengaluru Tech Store,LOC_HYD,Hyderabad Metro Depot,575,14,120.0,40
+LOC_BLR,Bengaluru Tech Store,LOC_CCU,Kolkata East Hub,1877,38,338.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_PNQ,Pune Express Store,844,19,160.0,60
+LOC_BLR,Bengaluru Tech Store,LOC_AMD,Ahmedabad Retail Center,1462,30,270.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_JAI,Jaipur Pink City Hub,1905,38,343.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_LKO,Lucknow North Depot,2040,41,367.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_IXC,Chandigarh Tri-City Hub,2401,47,432.0,80
+LOC_BLR,Bengaluru Tech Store,LOC_COK,Kochi Coastal Center,563,14,120.0,40
+LOC_MAA,Chennai Port Node,LOC_MUM,Mumbai Central Hub,1338,28,241.0,80
+LOC_MAA,Chennai Port Node,LOC_DEL,Delhi NCR Fulfillment,2176,43,392.0,80
+LOC_MAA,Chennai Port Node,LOC_BLR,Bengaluru Tech Store,346,10,80.0,40
+LOC_MAA,Chennai Port Node,LOC_HYD,Hyderabad Metro Depot,630,15,120.0,40
+LOC_MAA,Chennai Port Node,LOC_CCU,Kolkata East Hub,1666,34,300.0,80
+LOC_MAA,Chennai Port Node,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_MAA,Chennai Port Node,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_MAA,Chennai Port Node,LOC_JAI,Jaipur Pink City Hub,1200,25,216.0,80
+LOC_MAA,Chennai Port Node,LOC_LKO,Lucknow North Depot,1200,25,216.0,80
+LOC_MAA,Chennai Port Node,LOC_IXC,Chandigarh Tri-City Hub,1200,25,216.0,80
+LOC_MAA,Chennai Port Node,LOC_COK,Kochi Coastal Center,711,16,160.0,60
+LOC_HYD,Hyderabad Metro Depot,LOC_MUM,Mumbai Central Hub,711,16,160.0,60
+LOC_HYD,Hyderabad Metro Depot,LOC_DEL,Delhi NCR Fulfillment,1575,32,284.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_BLR,Bengaluru Tech Store,575,14,120.0,40
+LOC_HYD,Hyderabad Metro Depot,LOC_MAA,Chennai Port Node,630,15,120.0,40
+LOC_HYD,Hyderabad Metro Depot,LOC_CCU,Kolkata East Hub,1490,31,270.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_JAI,Jaipur Pink City Hub,1200,25,216.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_LKO,Lucknow North Depot,1200,25,216.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_IXC,Chandigarh Tri-City Hub,1200,25,216.0,80
+LOC_HYD,Hyderabad Metro Depot,LOC_COK,Kochi Coastal Center,1395,29,251.0,80
+LOC_CCU,Kolkata East Hub,LOC_MUM,Mumbai Central Hub,2081,41,375.0,80
+LOC_CCU,Kolkata East Hub,LOC_DEL,Delhi NCR Fulfillment,1491,31,270.0,80
+LOC_CCU,Kolkata East Hub,LOC_BLR,Bengaluru Tech Store,1877,38,338.0,80
+LOC_CCU,Kolkata East Hub,LOC_MAA,Chennai Port Node,1666,34,300.0,80
+LOC_CCU,Kolkata East Hub,LOC_HYD,Hyderabad Metro Depot,1490,31,270.0,80
+LOC_CCU,Kolkata East Hub,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_CCU,Kolkata East Hub,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_CCU,Kolkata East Hub,LOC_JAI,Jaipur Pink City Hub,1200,25,216.0,80
+LOC_CCU,Kolkata East Hub,LOC_LKO,Lucknow North Depot,975,21,176.0,60
+LOC_CCU,Kolkata East Hub,LOC_IXC,Chandigarh Tri-City Hub,1200,25,216.0,80
+LOC_CCU,Kolkata East Hub,LOC_COK,Kochi Coastal Center,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_MUM,Mumbai Central Hub,150,6,60.0,25
+LOC_PNQ,Pune Express Store,LOC_DEL,Delhi NCR Fulfillment,1483,30,270.0,80
+LOC_PNQ,Pune Express Store,LOC_BLR,Bengaluru Tech Store,844,19,160.0,60
+LOC_PNQ,Pune Express Store,LOC_MAA,Chennai Port Node,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_HYD,Hyderabad Metro Depot,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_CCU,Kolkata East Hub,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_AMD,Ahmedabad Retail Center,474,12,120.0,40
+LOC_PNQ,Pune Express Store,LOC_JAI,Jaipur Pink City Hub,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_LKO,Lucknow North Depot,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_IXC,Chandigarh Tri-City Hub,1200,25,216.0,80
+LOC_PNQ,Pune Express Store,LOC_COK,Kochi Coastal Center,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_MUM,Mumbai Central Hub,524,13,120.0,40
+LOC_AMD,Ahmedabad Retail Center,LOC_DEL,Delhi NCR Fulfillment,950,21,171.0,60
+LOC_AMD,Ahmedabad Retail Center,LOC_BLR,Bengaluru Tech Store,1462,30,270.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_MAA,Chennai Port Node,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_HYD,Hyderabad Metro Depot,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_CCU,Kolkata East Hub,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_PNQ,Pune Express Store,474,12,120.0,40
+LOC_AMD,Ahmedabad Retail Center,LOC_JAI,Jaipur Pink City Hub,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_LKO,Lucknow North Depot,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_IXC,Chandigarh Tri-City Hub,1200,25,216.0,80
+LOC_AMD,Ahmedabad Retail Center,LOC_COK,Kochi Coastal Center,1200,25,216.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_MUM,Mumbai Central Hub,1153,24,210.0,60
+LOC_JAI,Jaipur Pink City Hub,LOC_DEL,Delhi NCR Fulfillment,280,9,80.0,25
+LOC_JAI,Jaipur Pink City Hub,LOC_BLR,Bengaluru Tech Store,1905,38,343.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_MAA,Chennai Port Node,1200,25,216.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_HYD,Hyderabad Metro Depot,1200,25,216.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_CCU,Kolkata East Hub,1200,25,216.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_JAI,Jaipur Pink City Hub,LOC_LKO,Lucknow North Depot,594,14,120.0,40
+LOC_JAI,Jaipur Pink City Hub,LOC_IXC,Chandigarh Tri-City Hub,312,9,80.0,40
+LOC_JAI,Jaipur Pink City Hub,LOC_COK,Kochi Coastal Center,1200,25,216.0,80
+LOC_LKO,Lucknow North Depot,LOC_MUM,Mumbai Central Hub,1305,27,235.0,80
+LOC_LKO,Lucknow North Depot,LOC_DEL,Delhi NCR Fulfillment,555,14,120.0,40
+LOC_LKO,Lucknow North Depot,LOC_BLR,Bengaluru Tech Store,2040,41,367.0,80
+LOC_LKO,Lucknow North Depot,LOC_MAA,Chennai Port Node,1200,25,216.0,80
+LOC_LKO,Lucknow North Depot,LOC_HYD,Hyderabad Metro Depot,1200,25,216.0,80
+LOC_LKO,Lucknow North Depot,LOC_CCU,Kolkata East Hub,975,21,176.0,60
+LOC_LKO,Lucknow North Depot,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_LKO,Lucknow North Depot,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_LKO,Lucknow North Depot,LOC_JAI,Jaipur Pink City Hub,594,14,120.0,40
+LOC_LKO,Lucknow North Depot,LOC_IXC,Chandigarh Tri-City Hub,615,15,120.0,40
+LOC_LKO,Lucknow North Depot,LOC_COK,Kochi Coastal Center,1200,25,216.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_MUM,Mumbai Central Hub,1596,33,287.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_DEL,Delhi NCR Fulfillment,252,8,80.0,25
+LOC_IXC,Chandigarh Tri-City Hub,LOC_BLR,Bengaluru Tech Store,2401,47,432.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_MAA,Chennai Port Node,1200,25,216.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_HYD,Hyderabad Metro Depot,1200,25,216.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_CCU,Kolkata East Hub,1200,25,216.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_IXC,Chandigarh Tri-City Hub,LOC_JAI,Jaipur Pink City Hub,312,9,80.0,40
+LOC_IXC,Chandigarh Tri-City Hub,LOC_LKO,Lucknow North Depot,615,15,120.0,40
+LOC_IXC,Chandigarh Tri-City Hub,LOC_COK,Kochi Coastal Center,1200,25,216.0,80
+LOC_COK,Kochi Coastal Center,LOC_MUM,Mumbai Central Hub,1661,34,299.0,80
+LOC_COK,Kochi Coastal Center,LOC_DEL,Delhi NCR Fulfillment,2822,55,508.0,80
+LOC_COK,Kochi Coastal Center,LOC_BLR,Bengaluru Tech Store,563,14,120.0,40
+LOC_COK,Kochi Coastal Center,LOC_MAA,Chennai Port Node,711,16,160.0,60
+LOC_COK,Kochi Coastal Center,LOC_HYD,Hyderabad Metro Depot,1395,29,251.0,80
+LOC_COK,Kochi Coastal Center,LOC_CCU,Kolkata East Hub,1200,25,216.0,80
+LOC_COK,Kochi Coastal Center,LOC_PNQ,Pune Express Store,1200,25,216.0,80
+LOC_COK,Kochi Coastal Center,LOC_AMD,Ahmedabad Retail Center,1200,25,216.0,80
+LOC_COK,Kochi Coastal Center,LOC_JAI,Jaipur Pink City Hub,1200,25,216.0,80
+LOC_COK,Kochi Coastal Center,LOC_LKO,Lucknow North Depot,1200,25,216.0,80
+LOC_COK,Kochi Coastal Center,LOC_IXC,Chandigarh Tri-City Hub,1200,25,216.0,80
