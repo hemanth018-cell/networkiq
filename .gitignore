@@ -1,15 +1,12 @@
-# ── Python ─────────────────────────────────────────────────────────
+# ── Python compiled ─────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 *.egg
 *.egg-info/
-dist/
-build/
-.eggs/
 
-# ── Virtual Environments ────────────────────────────────────────────
+# ── Virtual Environments (380 MB — too large for GitHub 100MB file limit) ──
 venv/
 .venv/
 env/
@@ -17,23 +14,12 @@ ENV/
 backend/venv/
 backend/.venv/
 
-# ── Environment / Secrets ───────────────────────────────────────────
-.env
-.env.*
-!.env.example
-
-# ── Node / Frontend ─────────────────────────────────────────────────
+# ── Node modules (114 MB — too large, regenerate with npm install) ───
 node_modules/
 frontend/node_modules/
 frontend/dist/
 frontend/build/
 .npm/
-
-# ── Database files ──────────────────────────────────────────────────
-*.db
-*.sqlite
-*.sqlite3
-data/networkiq.db
 
 # ── IDE / OS ─────────────────────────────────────────────────────────
 .vscode/
@@ -42,15 +28,5 @@ data/networkiq.db
 Thumbs.db
 desktop.ini
 
-# ── Logs ────────────────────────────────────────────────────────────
+# ── Logs ─────────────────────────────────────────────────────────────
 *.log
-logs/
-
-# ── Compiled / Cache ─────────────────────────────────────────────────
-*.pyc
-*.pyo
-.mypy_cache/
-.pytest_cache/
-.ruff_cache/
-htmlcov/
-.coverage
