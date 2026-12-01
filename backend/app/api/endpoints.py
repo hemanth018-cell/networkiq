@@ -1,5 +1,6 @@
 import os
 import json
+from pathlib import Path
 import pandas as pd
 from datetime import datetime
 from fastapi import APIRouter, Depends, HTTPException
@@ -23,7 +24,8 @@ from app.agents.pipeline import MultiAgentPipeline
 router = APIRouter()
 
 # Single authoritative data source — Kaggle-generated CSVs
-DATA_DIR = "C:/Users/user/.gemini/antigravity/scratch/networkiq/data/sample"
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+DATA_DIR = os.getenv("DATA_DIR", str(PROJECT_ROOT / "data" / "sample"))
 
 
 def load_dataset_dataframes():
@@ -156,7 +158,7 @@ def get_database_status(db: Session = Depends(get_db)):
     sqlite_stats = {
         "engine": "SQLite + SQLAlchemy 2.0 ORM",
         "file_location": "data/networkiq.db",
-        "absolute_path": "C:\\Users\\user\\.gemini\\antigravity\\scratch\\networkiq\\data\\networkiq.db",
+        "absolute_path": str((PROJECT_ROOT / "data" / "networkiq.db").resolve()),
         "connection_module": "backend/app/database/database.py",
         "tables": {
             "skus": db.query(SKUModel).count(),

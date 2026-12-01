@@ -74,6 +74,27 @@ Frontend Control Tower will launch at `http://localhost:3000`.
 
 ---
 
+## ☁️ One-Click Deploy on Render.com
+
+This repository includes `render.yaml`, `Dockerfile`, and `build.sh` so FastAPI serves both the `/api` backend and the compiled React frontend from a single live URL.
+
+### Option A: Render Blueprint (Easiest — Recommended)
+1. Push your latest code to GitHub.
+2. Go to [Render Dashboard](https://dashboard.render.com/) -> **New +** -> **Blueprint**.
+3. Connect your `networkiq` GitHub repository.
+4. Click **Deploy Blueprint**. Render reads `render.yaml`, builds the Docker image (`Dockerfile`), checks `/api/health`, and launches your live site.
+
+### Option B: Manual Web Service (Python Runtime)
+If creating a standard **Web Service** instead of Blueprint:
+- **Language / Runtime:** `Python 3` (or `Docker`)
+- **Build Command:** `bash build.sh`
+- **Start Command:** `cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+- **Health Check Path:** `/api/health`
+
+*(Optional)* Add `MONGODB_URL` in Render's **Environment** tab to sync with MongoDB Atlas.
+
+---
+
 ## 🧪 Running Tests
 
 ```bash

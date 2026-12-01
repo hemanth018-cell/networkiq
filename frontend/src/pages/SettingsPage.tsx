@@ -14,7 +14,7 @@ export const SettingsPage: React.FC = () => {
 
   useEffect(() => {
     api.getDatabaseStatus().then(setDbStatus);
-    fetch('/api/dataset/info').then(r => r.json()).then(setDatasetInfo).catch(() => setDatasetInfo(null));
+    api.getDatasetInfo().then(setDatasetInfo);
   }, []);
 
   const handleTestMongo = async () => {

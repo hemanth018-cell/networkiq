@@ -4,7 +4,15 @@ import {
   AgentStatusInfo, AuditLog, ScenarioParams
 } from '../types';
 
-const API_BASE = '/api';
+const resolveApiBase = (): string => {
+  const configured = import.meta.env.VITE_API_URL?.trim();
+  if (!configured) return '/api';
+  const withProtocol = /^https?:\/\//i.test(configured) ? configured : `https://${configured}`;
+  const trimmed = withProtocol.replace(/\/+$/, '');
+  return trimmed.endsWith('/api') ? trimmed : `${trimmed}/api`;
+};
+
+const API_BASE = resolveApiBase();
 
 export const api = {
   getDashboard: async (): Promise<DashboardSummary> => {
@@ -289,6 +297,15 @@ export const api = {
   resetDemoData: async (): Promise<any> => {
     const res = await axios.post(`${API_BASE}/data/reset-demo`);
     return res.data;
+  },
+
+  getDatasetInfo: async (): Promise<any> => {
+    try {
+      const res = await axios.get(`${API_BASE}/dataset/info`);
+      return res.data;
+    } catch {
+      return null;
+    }
   },
 
   getDemandAnalysis: async (locationId: string, skuId: string): Promise<any> => {
